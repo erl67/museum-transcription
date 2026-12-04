@@ -1,0 +1,995 @@
+{
+  "version": 1,
+  "note": "Catalogue number was on the Zeros page of the Egg Sheet. Eggs probably missing, card still present and scanned.",
+  "records": {
+    "E26": {
+      "family": "Anatidae",
+      "species": "Somateria mollissima",
+      "cards": {
+        "Somateria_mollissima_E26": [
+          "scans/eggs/Anatidae/Somateria_mollissima/JPEG/Somateria_mollissima_E26.jpg"
+        ]
+      }
+    },
+    "E66": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E66": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E66.jpg"
+        ]
+      }
+    },
+    "E93": {
+      "family": "Trochilidae",
+      "species": "Archilochus colubris",
+      "cards": {
+        "Archilochus_colubris_E93": [
+          "scans/eggs/Trochilidae/Archilochus_colubris/JPEG/Archilochus_colubris_E93.jpg"
+        ]
+      }
+    },
+    "E118": {
+      "family": "Fringillidae",
+      "species": "Spinus tristis",
+      "cards": {
+        "Spinus_tristis_E118": [
+          "scans/eggs/Fringillidae/Spinus_tristis/JPEG/Spinus_tristis_E118.jpg"
+        ]
+      }
+    },
+    "E162": {
+      "family": "Parulidae",
+      "species": "Setophaga caerulescens",
+      "cards": {
+        "Setophaga_caerulescens_E162": [
+          "scans/eggs/Parulidae/Setophaga_caerulescens/JPEG/Setophaga_caerulescens_E162.jpg"
+        ]
+      }
+    },
+    "E174": {
+      "family": "Rallidae",
+      "species": "Porphyrio martinicus",
+      "cards": {
+        "Porphyrio_martinicus_E174": [
+          "scans/eggs/Rallidae/Porphyrio_martinicus/JPEG/Porphyrio_martinicus_E174.jpg"
+        ]
+      }
+    },
+    "E235": {
+      "family": "Charadriidae",
+      "species": "Charadrius vociferus",
+      "cards": {
+        "Charadrius_vociferus_E235": [
+          "scans/eggs/Charadriidae/Charadrius_vociferus/JPEG/Charadrius_vociferus_E235.jpg"
+        ]
+      }
+    },
+    "E268": {
+      "family": "Strigidae",
+      "species": "Strix varia",
+      "cards": {
+        "Strix_varia_E268": [
+          "scans/eggs/Strigidae/Strix_varia/JPEG/Strix_varia_E268.jpg"
+        ]
+      }
+    },
+    "E276": {
+      "family": "Picidae",
+      "species": "Picoides pubescens",
+      "cards": {
+        "Picoides_pubescens_E276": [
+          "scans/eggs/Picidae/Picoides_pubescens/JPEG/Picoides_pubescens_E276.jpg"
+        ]
+      }
+    },
+    "E318": {
+      "family": "Corvidae",
+      "species": "Cyanocitta cristata",
+      "cards": {
+        "Cyanocitta_cristata_E318": [
+          "scans/eggs/Corvidae/Cyanocitta_cristata/JPEG/Cyanocitta_cristata_E318.jpg"
+        ]
+      }
+    },
+    "E390": {
+      "family": "Laniidae",
+      "species": "Lanius ludovicianus",
+      "cards": {
+        "Lanius_ludovicianus_E390": [
+          "scans/eggs/Laniidae/Lanius_ludovicianus/JPEG/Lanius_ludovicianus_E390.jpg"
+        ]
+      }
+    },
+    "E528": {
+      "family": "Icteridae",
+      "species": "Sturnella magna",
+      "cards": {
+        "Sturnella_magna_E528": [
+          "scans/eggs/Icteridae/Sturnella_magna/JPEG/Sturnella_magna_E528.jpg"
+        ]
+      }
+    },
+    "E621": {
+      "family": "Hirundinidae",
+      "species": "Riparia riparia",
+      "cards": {
+        "Riparia_riparia_E621": [
+          "scans/eggs/Hirundinidae/Riparia_riparia/JPEG/Riparia_riparia_E621.jpg"
+        ]
+      }
+    },
+    "E643": {
+      "family": "Scolopacidae",
+      "species": "Calidris minutilla",
+      "cards": {
+        "Calidris_minutilla_E643": [
+          "scans/eggs/Scolopacidae/Calidris_minutilla/JPEG/Calidris_minutilla_E643.jpg"
+        ]
+      }
+    },
+    "E734": {
+      "family": "Alcedinidae",
+      "species": "Megaceryle alcyon",
+      "cards": {
+        "Megaceryle_alcyon_E734": [
+          "scans/eggs/Alcedinidae/Megaceryle_alcyon/JPEG/Megaceryle_alcyon_E734.jpg"
+        ]
+      }
+    },
+    "E819": {
+      "family": "Alcidae",
+      "species": "Cepphus grylle",
+      "cards": {
+        "Cepphus_grylle_E819": [
+          "scans/eggs/Alcidae/Cepphus_grylle/JPEG/Cepphus_grylle_E819.jpg"
+        ]
+      }
+    },
+    "E820": {
+      "family": "Alcidae",
+      "species": "Cepphus grylle",
+      "cards": {
+        "Cepphus_grylle_E820": [
+          "scans/eggs/Alcidae/Cepphus_grylle/JPEG/Cepphus_grylle_E820.jpg"
+        ]
+      }
+    },
+    "E888": {
+      "family": "Rallidae",
+      "species": "Fulica americana",
+      "cards": {
+        "Fulica_americana_E888": [
+          "scans/eggs/Rallidae/Fulica_americana/JPEG/Fulica_americana_E888.jpg"
+        ]
+      }
+    },
+    "E984": {
+      "family": "Scolopacidae",
+      "species": "Actitis macularius",
+      "cards": {
+        "Actitis_macularius_E984": [
+          "scans/eggs/Scolopacidae/Actitis_macularius/JPEG/Actitis_macularius_E984.jpg"
+        ]
+      }
+    },
+    "E1036": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E1036": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E1036.jpg"
+        ]
+      }
+    },
+    "E1081": {
+      "family": "Passerellidae",
+      "species": "Ammodramus savannarum",
+      "cards": {
+        "Ammodramus_savannarum_E1081": [
+          "scans/eggs/Passerellidae/Ammodramus_savannarum/JPEG/Ammodramus_savannarum_E1081(A).jpg",
+          "scans/eggs/Passerellidae/Ammodramus_savannarum/JPEG/Ammodramus_savannarum_E1081(B).jpg"
+        ]
+      }
+    },
+    "E1141": {
+      "family": "Cathartidae",
+      "species": "Cathartes aura",
+      "cards": {
+        "Cathartes_aura_E1141": [
+          "scans/eggs/Cathartidae/Cathartes_aura/JPEG/Cathartes_aura_E1141.jpg"
+        ]
+      }
+    },
+    "E1408": {
+      "family": "Scolopacidae",
+      "species": "Calidris pusilla",
+      "cards": {
+        "Calidris_pusilla_E1408": [
+          "scans/eggs/Scolopacidae/Calidris_pusilla/JPEG/Calidris_pusilla_E1408.jpg"
+        ]
+      }
+    },
+    "E1508": {
+      "family": "Cardinalidae",
+      "species": "Passerina ciris",
+      "cards": {
+        "Passerina_ciris_E1508": [
+          "scans/eggs/Cardinalidae/Passerina_ciris/JPEG/Passerina_ciris_E1508(A).jpg",
+          "scans/eggs/Cardinalidae/Passerina_ciris/JPEG/Passerina_ciris_E1508(B).jpg"
+        ]
+      }
+    },
+    "E1522": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E1522": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E1522.jpg"
+        ]
+      }
+    },
+    "E1637": {
+      "family": "Tyrannidae",
+      "species": "Tyrannus tyrannus",
+      "cards": {
+        "Tyrannus_tyrannus_E1637": [
+          "scans/eggs/Tyrannidae/Tyrannus_tyrannus/JPEG/Tyrannus_tyrannus_E1637.jpg"
+        ]
+      }
+    },
+    "E1758": {
+      "family": "Accipitridae",
+      "species": "Accipiter striatus",
+      "cards": {
+        "Accipiter_striatus_E1758": [
+          "scans/eggs/Accipitridae/Accipiter_striatus/JPEG/Accipiter_striatus_E1758.jpg"
+        ]
+      }
+    },
+    "E1804": {
+      "family": "Scolopacidae",
+      "species": "Actitis macularius",
+      "cards": {
+        "Actitis_macularius_E1804": [
+          "scans/eggs/Scolopacidae/Actitis_macularius/JPEG/Actitis_macularius_E1804.jpg"
+        ]
+      }
+    },
+    "E1827": {
+      "family": "Tyrannidae",
+      "species": "Tyrannus tyrannus",
+      "cards": {
+        "Tyrannus_tyrannus_E1827": [
+          "scans/eggs/Tyrannidae/Tyrannus_tyrannus/JPEG/Tyrannus_tyrannus_E1827.jpg"
+        ]
+      }
+    },
+    "E1838": {
+      "family": "Tyrannidae",
+      "species": "Contopus virens",
+      "cards": {
+        "Contopus_virens_E1838": [
+          "scans/eggs/Tyrannidae/Contopus_virens/JPEG/Contopus_virens_E1838.jpg"
+        ]
+      }
+    },
+    "E1840": {
+      "family": "Tyrannidae",
+      "species": "Empidonax virescens",
+      "cards": {
+        "Empidonax_virescens_E1840": [
+          "scans/eggs/Tyrannidae/Empidonax_virescens/JPEG/Empidonax_virescens_E1840.jpg"
+        ]
+      }
+    },
+    "E1868": {
+      "family": "Passerellidae",
+      "species": "Pooecetes gramineus",
+      "cards": {
+        "Pooecetes_gramineus_E1868": [
+          "scans/eggs/Passerellidae/Pooecetes_gramineus/JPEG/Pooecetes_gramineus_E1868.jpg"
+        ]
+      }
+    },
+    "E1874": {
+      "family": "Passerellidae",
+      "species": "Spizella pusilla",
+      "cards": {
+        "Spizella_pusilla_E1874": [
+          "scans/eggs/Passerellidae/Spizella_pusilla/JPEG/Spizella_pusilla_E1874.jpg"
+        ]
+      }
+    },
+    "E1930": {
+      "family": "Parulidae",
+      "species": "Setophaga petechia",
+      "cards": {
+        "Setophaga_petechia_E1930": [
+          "scans/eggs/Parulidae/Setophaga_petechia/JPEG/Setophaga_petechia_E1930.jpg"
+        ]
+      }
+    },
+    "E1943": {
+      "family": "Icteridae",
+      "species": "Icteria virens",
+      "cards": {
+        "Icteria_virens_E1943": [
+          "scans/eggs/Icteridae/Icteria_virens/JPEG/Icteria_virens_E1943.jpg"
+        ]
+      }
+    },
+    "E2065": {
+      "family": "Ciconiidae",
+      "species": "Mycteria americana",
+      "cards": {
+        "Mycteria_americana_E2065": [
+          "scans/eggs/Ciconiidae/Mycteria_americana/JPEG/Mycteria_americana_E2065.jpg"
+        ]
+      }
+    },
+    "E2190": {
+      "family": "Tyrannidae",
+      "species": "Ochthoeca rufipectoralis",
+      "cards": {
+        "Ochthoeca_rufipectoralis_E2190": [
+          "scans/eggs/Tyrannidae/Ochthoeca_rufipectoralis/JPEG/Ochthoeca_rufipectoralis_E2190.jpg"
+        ]
+      }
+    },
+    "E2191": {
+      "family": "Tyrannidae",
+      "species": "Ochthoeca rufipectoralis",
+      "cards": {
+        "Ochthoeca_rufipectoralis_E2191": [
+          "scans/eggs/Tyrannidae/Ochthoeca_rufipectoralis/JPEG/Ochthoeca_rufipectoralis_E2191.jpg"
+        ]
+      }
+    },
+    "E2192": {
+      "family": "Passerellidae",
+      "species": "Atlapetes rufinucha",
+      "cards": {
+        "Atlapetes_rufinucha_E2192": [
+          "scans/eggs/Passerellidae/Atlapetes_rufinucha/JPEG/Atlapetes_rufinucha_E2192.jpg"
+        ]
+      }
+    },
+    "E2361": {
+      "family": "Caprimulgidae",
+      "species": "Antrostomus vociferus",
+      "cards": {
+        "Antrostomus_vociferus_E2361": [
+          "scans/eggs/Caprimulgidae/Antrostomus_vociferus/JPEG/Antrostomus_vociferus_E2361.jpg"
+        ]
+      }
+    },
+    "E2364": {
+      "family": "Vireonidae",
+      "species": "Vireo olivaceus",
+      "cards": {
+        "Vireo_olivaceus_E2364": [
+          "scans/eggs/Vireonidae/Vireo_olivaceus/JPEG/Vireo_olivaceus_E2364.jpg"
+        ]
+      }
+    },
+    "E2400": {
+      "family": "Fregatidae",
+      "species": "Fregata magnificens",
+      "cards": {
+        "Fregata_magnificens_E2400": [
+          "scans/eggs/Fregatidae/Fregata_magnificens/JPEG/Fregata_magnificens_E2400.jpg"
+        ]
+      }
+    },
+    "E2452": {
+      "family": "Scolopacidae",
+      "species": "Tringa semipalmata",
+      "cards": {
+        "Tringa_semipalmata_E2452": [
+          "scans/eggs/Scolopacidae/Tringa_semipalmata/JPEG/Tringa_semipalmata_E2452.jpg"
+        ]
+      }
+    },
+    "E2537": {
+      "family": "Ploceidae",
+      "species": "Ploceus velatus",
+      "cards": {
+        "Ploceus_velatus_E2537": [
+          "scans/eggs/Ploceidae/Ploceus_velatus/JPEG/Ploceus_velatus_E2537(A).jpg",
+          "scans/eggs/Ploceidae/Ploceus_velatus/JPEG/Ploceus_velatus_E2537(B).jpg"
+        ]
+      }
+    },
+    "E2596": {
+      "family": "Sturnidae",
+      "species": "Lamprotornis bicolor",
+      "cards": {
+        "Lamprotornis_bicolor_E2596": [
+          "scans/eggs/Sturnidae/Lamprotornis_bicolor/JPEG/Lamprotornis_bicolor_E2596.jpg"
+        ]
+      }
+    },
+    "E2700": {
+      "family": "Scolopacidae",
+      "species": "Calidris pusilla",
+      "cards": {
+        "Calidris_pusilla_E2700": [
+          "scans/eggs/Scolopacidae/Calidris_pusilla/JPEG/Calidris_pusilla_E2700.jpg"
+        ]
+      }
+    },
+    "E2721": {
+      "family": "Passerellidae",
+      "species": "Passerculus sandwichensis",
+      "cards": {
+        "Passerculus_sandwichensis_E2721": [
+          "scans/eggs/Passerellidae/Passerculus_sandwichensis/JPEG/Passerculus_sandwichensis_E2721.jpg"
+        ]
+      }
+    },
+    "E2747": {
+      "family": "Charadriidae",
+      "species": "Charadrius semipalmatus",
+      "cards": {
+        "Charadrius_semipalmatus_E2747": [
+          "scans/eggs/Charadriidae/Charadrius_semipalmatus/JPEG/Charadrius_semipalmatus_E2747.jpg"
+        ]
+      }
+    },
+    "E2816": {
+      "family": "Scolopacidae",
+      "species": "Steganopus tricolor",
+      "cards": {
+        "Steganopus_tricolor_E2816": [
+          "scans/eggs/Scolopacidae/Steganopus_tricolor/JPEG/Steganopus_tricolor_E2816.jpg"
+        ]
+      }
+    },
+    "E2913": {
+      "family": "Mimidae",
+      "species": "Toxostoma rufum",
+      "cards": {
+        "Toxostoma_rufum_E2913": [
+          "scans/eggs/Mimidae/Toxostoma_rufum/JPEG/Toxostoma_rufum_E2913.jpg"
+        ]
+      }
+    },
+    "E2925": {
+      "family": "Mimidae",
+      "species": "Dumetella carolinensis",
+      "cards": {
+        "Dumetella_carolinensis_E2925": [
+          "scans/eggs/Mimidae/Dumetella_carolinensis/JPEG/Dumetella_carolinensis_E2925.jpg"
+        ]
+      }
+    },
+    "E2927": {
+      "family": "Cardinalidae",
+      "species": "Pheucticus ludovicianus",
+      "cards": {
+        "Pheucticus_ludovicianus_E2927": [
+          "scans/eggs/Cardinalidae/Pheucticus_ludovicianus/JPEG/Pheucticus_ludovicianus_E2927.jpg"
+        ]
+      }
+    },
+    "E2928": {
+      "family": "Passerellidae",
+      "species": "Pipilo erythrophthalmus",
+      "cards": {
+        "Pipilo_erythrophthalmus_E2928": [
+          "scans/eggs/Passerellidae/Pipilo_erythrophthalmus/JPEG/Pipilo_erythrophthalmus_E2928.jpg"
+        ]
+      }
+    },
+    "E2997": {
+      "family": "Parulidae",
+      "species": "Setophaga pensylvanica",
+      "cards": {
+        "Setophaga_pensylvanica_E2997": [
+          "scans/eggs/Parulidae/Setophaga_pensylvanica/JPEG/Setophaga_pensylvanica_E2997.jpg"
+        ]
+      }
+    },
+    "E3001": {
+      "family": "Passerellidae",
+      "species": "Spizella passerina",
+      "cards": {
+        "Spizella_passerina_E3001": [
+          "scans/eggs/Passerellidae/Spizella_passerina/JPEG/Spizella_passerina_E3001.jpg"
+        ]
+      }
+    },
+    "E3021": {
+      "family": "Passerellidae",
+      "species": "Junco hyemalis",
+      "cards": {
+        "Junco_hyemalis_E3021": [
+          "scans/eggs/Passerellidae/Junco_hyemalis/JPEG/Junco_hyemalis_E3021.jpg"
+        ]
+      }
+    },
+    "E3046": {
+      "family": "Passerellidae",
+      "species": "Melospiza melodia",
+      "cards": {
+        "Melospiza_melodia_E3046": [
+          "scans/eggs/Passerellidae/Melospiza_melodia/JPEG/Melospiza_melodia_E3046.jpg"
+        ]
+      }
+    },
+    "E3279": {
+      "family": "Troglodytidae",
+      "species": "Troglodytes aedon",
+      "cards": {
+        "Troglodytes_aedon_E3279": [
+          "scans/eggs/Troglodytidae/Troglodytes_aedon/JPEG/Troglodytes_aedon_E3279.jpg"
+        ]
+      }
+    },
+    "E3582": {
+      "family": "Turdidae",
+      "species": "Sialia sialis",
+      "cards": {
+        "Sialia_sialis_E3582": [
+          "scans/eggs/Turdidae/Sialia_sialis/JPEG/Sialia_sialis_E3582.jpg"
+        ]
+      }
+    },
+    "E3670": {
+      "family": "Emberizidae",
+      "species": "Schoeniclus schoeniclus",
+      "cards": {
+        "Schoeniclus_schoeniclus_E3670": [
+          "scans/eggs/Emberizidae/Schoeniclus_schoeniclus/JPEG/Schoeniclus_schoeniclus_E3670(A).jpg",
+          "scans/eggs/Emberizidae/Schoeniclus_schoeniclus/JPEG/Schoeniclus_schoeniclus_E3670(B).jpg"
+        ]
+      }
+    },
+    "E3771": {
+      "family": "Scolopacidae",
+      "species": "Calidris maritima",
+      "cards": {
+        "Calidris_maritima_E3771": [
+          "scans/eggs/Scolopacidae/Calidris_maritima/JPEG/Calidris_maritima_E3771.jpg"
+        ]
+      }
+    },
+    "E3995": {
+      "family": "Scolopacidae",
+      "species": "Calidris melanotos",
+      "cards": {
+        "Calidris_melanotos_E3995": [
+          "scans/eggs/Scolopacidae/Calidris_melanotos/JPEG/Calidris_melanotos_E3995.jpg"
+        ]
+      }
+    },
+    "E3996": {
+      "family": "Scolopacidae",
+      "species": "Calidris melanotos",
+      "cards": {
+        "Calidris_melanotos_E3996": [
+          "scans/eggs/Scolopacidae/Calidris_melanotos/JPEG/Calidris_melanotos_E3996.jpg"
+        ]
+      }
+    },
+    "E4019": {
+      "family": "Laridae",
+      "species": "Xema sabini",
+      "cards": {
+        "Xema_sabini_E4019": [
+          "scans/eggs/Laridae/Xema_sabini/JPEG/Xema_sabini_E4019.jpg"
+        ]
+      }
+    },
+    "E4079": {
+      "family": "Parulidae",
+      "species": "Setophaga magnolia",
+      "cards": {
+        "Setophaga_magnolia_E4079": [
+          "scans/eggs/Parulidae/Setophaga_magnolia/JPEG/Setophaga_magnolia_E4079.jpg"
+        ]
+      }
+    },
+    "E4115": {
+      "family": "Parulidae",
+      "species": "Geothlypis trichas",
+      "cards": {
+        "Geothlypis_trichas_E4115": [
+          "scans/eggs/Parulidae/Geothlypis_trichas/JPEG/Geothlypis_trichas_E4115.jpg"
+        ]
+      }
+    },
+    "E4188": {
+      "family": "Laridae",
+      "species": "Larus delawarensis",
+      "cards": {
+        "Larus_delawarensis_E4188": [
+          "scans/eggs/Laridae/Larus_delawarensis/JPEG/Larus_delawarensis_E4188.jpg"
+        ]
+      }
+    },
+    "E4210": {
+      "family": "Parulidae",
+      "species": "Seiurus aurocapilla",
+      "cards": {
+        "Seiurus_aurocapilla_E4210": [
+          "scans/eggs/Parulidae/Seiurus_aurocapilla/JPEG/Seiurus_aurocapilla_E4210.jpg"
+        ]
+      }
+    },
+    "E4224": {
+      "family": "Alaudidae",
+      "species": "Eremophila alpestris",
+      "cards": {
+        "Eremophila_alpestris_E4224": [
+          "scans/eggs/Alaudidae/Eremophila_alpestris/JPEG/Eremophila_alpestris_E4224.jpg"
+        ]
+      }
+    },
+    "E4796": {
+      "family": "Anatidae",
+      "species": "Clangula hyemalis",
+      "cards": {
+        "Clangula_hyemalis_E4796": [
+          "scans/eggs/Anatidae/Clangula_hyemalis/JPEG/Clangula_hyemalis_E4796.jpg"
+        ]
+      }
+    },
+    "E4942": {
+      "family": "Accipitridae",
+      "species": "Buteo jamaicensis",
+      "cards": {
+        "Buteo_jamaicensis_E4942": [
+          "scans/eggs/Accipitridae/Buteo_jamaicensis/JPEG/Buteo_jamaicensis_E4942.jpg"
+        ]
+      }
+    },
+    "E5197": {
+      "family": "Falconidae",
+      "species": "Falco mexicanus",
+      "cards": {
+        "Falco_mexicanus_E5197": [
+          "scans/eggs/Falconidae/Falco_mexicanus/JPEG/Falco_mexicanus_E5197(A).jpg",
+          "scans/eggs/Falconidae/Falco_mexicanus/JPEG/Falco_mexicanus_E5197(B).jpg"
+        ]
+      }
+    },
+    "E5478": {
+      "family": "Charadriidae",
+      "species": "Charadrius vociferus",
+      "cards": {
+        "Charadrius_vociferus_E5478": [
+          "scans/eggs/Charadriidae/Charadrius_vociferus/JPEG/Charadrius_vociferus_E5478.jpg"
+        ]
+      }
+    },
+    "E5513": {
+      "family": "Charadriidae",
+      "species": "Charadrius vociferus",
+      "cards": {
+        "Charadrius_vociferus_E5513": [
+          "scans/eggs/Charadriidae/Charadrius_vociferus/JPEG/Charadrius_vociferus_E5513.jpg"
+        ]
+      }
+    },
+    "E5532": {
+      "family": "Charadriidae",
+      "species": "Pluvialis dominica",
+      "cards": {
+        "Pluvialis_dominica_E5532": [
+          "scans/eggs/Charadriidae/Pluvialis_dominica/JPEG/Pluvialis_dominica_E5532(A).jpg"
+        ]
+      }
+    },
+    "E5642": {
+      "family": "Scolopacidae",
+      "species": "Arenaria melanocephala",
+      "cards": {
+        "Arenaria_melanocephala_E5642": [
+          "scans/eggs/Scolopacidae/Arenaria_melanocephala/JPEG/Arenaria_melanocephala_E5642(A).jpg",
+          "scans/eggs/Scolopacidae/Arenaria_melanocephala/JPEG/Arenaria_melanocephala_E5642(B).jpg"
+        ]
+      }
+    },
+    "E5817": {
+      "family": "Scolopacidae",
+      "species": "Calidris minutilla",
+      "cards": {
+        "Calidris_minutilla_E5817": [
+          "scans/eggs/Scolopacidae/Calidris_minutilla/JPEG/Calidris_minutilla_E5817.jpg"
+        ]
+      }
+    },
+    "E5877": {
+      "family": "Scolopacidae",
+      "species": "Calidris alpina",
+      "cards": {
+        "Calidris_alpina_E5877": [
+          "scans/eggs/Scolopacidae/Calidris_alpina/JPEG/Calidris_alpina_E5877(A).jpg",
+          "scans/eggs/Scolopacidae/Calidris_alpina/JPEG/Calidris_alpina_E5877(B).jpg"
+        ]
+      }
+    },
+    "E6545": {
+      "family": "Laridae",
+      "species": "Thalasseus maximus",
+      "cards": {
+        "Thalasseus_maximus_E6545": [
+          "scans/eggs/Laridae/Thalasseus_maximus/JPEG/Thalasseus_maximus_E6545(A).jpg",
+          "scans/eggs/Laridae/Thalasseus_maximus/JPEG/Thalasseus_maximus_E6545(B).jpg"
+        ]
+      }
+    },
+    "E6782": {
+      "family": "Columbidae",
+      "species": "Columbina passerina",
+      "cards": {
+        "Columbina_passerina_E6782": [
+          "scans/eggs/Columbidae/Columbina_passerina/JPEG/Columbina_passerina_E6782.jpg"
+        ]
+      }
+    },
+    "E6887": {
+      "family": "Caprimulgidae",
+      "species": "Nyctidromus albicollis",
+      "cards": {
+        "Nyctidromus_albicollis_E6887": [
+          "scans/eggs/Caprimulgidae/Nyctidromus_albicollis/JPEG/Nyctidromus_albicollis_E6887.jpg"
+        ]
+      }
+    },
+    "E7083": {
+      "family": "Tyrannidae",
+      "species": "Sayornis phoebe",
+      "cards": {
+        "Sayornis_phoebe_E7083": [
+          "scans/eggs/Tyrannidae/Sayornis_phoebe/JPEG/Sayornis_phoebe_E7083.jpg"
+        ]
+      }
+    },
+    "E7408": {
+      "family": "Paridae",
+      "species": "Poecile atricapillus",
+      "cards": {
+        "Poecile_atricapillus_E7408": [
+          "scans/eggs/Paridae/Poecile_atricapillus/JPEG/Poecile_atricapillus_E7408.jpg"
+        ]
+      }
+    },
+    "E7459": {
+      "family": "Sittidae",
+      "species": "Sitta pygmaea",
+      "cards": {
+        "Sitta_pygmaea_E7459": [
+          "scans/eggs/Sittidae/Sitta_pygmaea/JPEG/Sitta_pygmaea_E7459.jpg"
+        ]
+      }
+    },
+    "E7533": {
+      "family": "Troglodytidae",
+      "species": "Cistothorus palustris",
+      "cards": {
+        "Cistothorus_palustris_E7533": [
+          "scans/eggs/Troglodytidae/Cistothorus_palustris/JPEG/Cistothorus_palustris_E7533.jpg"
+        ]
+      }
+    },
+    "E7651": {
+      "family": "Turdidae",
+      "species": "Turdus migratorius",
+      "cards": {
+        "Turdus_migratorius_E7651": [
+          "scans/eggs/Turdidae/Turdus_migratorius/JPEG/Turdus_migratorius_E7651.jpg"
+        ]
+      }
+    },
+    "E7761": {
+      "family": "Parulidae",
+      "species": "Setophaga petechia",
+      "cards": {
+        "Setophaga_petechia_E7761": [
+          "scans/eggs/Parulidae/Setophaga_petechia/JPEG/Setophaga_petechia_E7761.jpg"
+        ]
+      }
+    },
+    "E7762": {
+      "family": "Parulidae",
+      "species": "Setophaga petechia",
+      "cards": {
+        "Setophaga_petechia_E7762": [
+          "scans/eggs/Parulidae/Setophaga_petechia/JPEG/Setophaga_petechia_E7762.jpg"
+        ]
+      }
+    },
+    "E8063": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E8063": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063(B).jpg"
+        ],
+        "Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084(A).jpg"
+        ]
+      }
+    },
+    "E8068": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084(A).jpg"
+        ],
+        "Cardinalis_cardinalis_E8068": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8068(B).jpg"
+        ]
+      }
+    },
+    "E8073": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084(A).jpg"
+        ],
+        "Cardinalis_cardinalis_E8073": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8073(B).jpg"
+        ]
+      }
+    },
+    "E8081": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084(A).jpg"
+        ],
+        "Cardinalis_cardinalis_E8081": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8081(B).jpg"
+        ]
+      }
+    },
+    "E8084": {
+      "family": "Cardinalidae",
+      "species": "Cardinalis cardinalis",
+      "cards": {
+        "Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8063_E8068_E8073_E8081_E8084(A).jpg"
+        ],
+        "Cardinalis_cardinalis_E8084": [
+          "scans/eggs/Cardinalidae/Cardinalis_cardinalis/JPEG/Cardinalis_cardinalis_E8084(B).jpg"
+        ]
+      }
+    },
+    "E8468": {
+      "family": "Plectrophenacidae",
+      "species": "Calcarius pictus",
+      "cards": {
+        "Calcarius_pictus_E8468": [
+          "scans/eggs/Plectrophenacidae/Calcarius_pictus/JPEG/Calcarius_pictus_E8468.jpg"
+        ]
+      }
+    },
+    "E8502": {
+      "family": "Caprimulgidae",
+      "species": "Chordeiles minor",
+      "cards": {
+        "Chordeiles_minor_E8502": [
+          "scans/eggs/Caprimulgidae/Chordeiles_minor/JPEG/Chordeiles_minor_E8502(A).jpg",
+          "scans/eggs/Caprimulgidae/Chordeiles_minor/JPEG/Chordeiles_minor_E8502(B).jpg"
+        ]
+      }
+    },
+    "E8503": {
+      "family": "Caprimulgidae",
+      "species": "Chordeiles minor",
+      "cards": {
+        "Chordeiles_minor_E8503": [
+          "scans/eggs/Caprimulgidae/Chordeiles_minor/JPEG/Chordeiles_minor_E8503(A).jpg",
+          "scans/eggs/Caprimulgidae/Chordeiles_minor/JPEG/Chordeiles_minor_E8503(B).jpg"
+        ]
+      }
+    },
+    "E8688": {
+      "family": "Mimidae",
+      "species": "Mimus polyglottos",
+      "cards": {
+        "Mimus_polyglottos_E8688": [
+          "scans/eggs/Mimidae/Mimus_polyglottos/JPEG/Mimus_polyglottos_E8688.jpg"
+        ]
+      }
+    },
+    "E8713": {
+      "family": "Columbidae",
+      "species": "Leptotila verreauxi",
+      "cards": {
+        "Leptotila_verreauxi_E8713": [
+          "scans/eggs/Columbidae/Leptotila_verreauxi/JPEG/Leptotila_verreauxi_E8713(A).jpg",
+          "scans/eggs/Columbidae/Leptotila_verreauxi/JPEG/Leptotila_verreauxi_E8713(B).jpg"
+        ]
+      }
+    },
+    "E8881": {
+      "family": "Parulidae",
+      "species": "Setophaga cerulea",
+      "cards": {
+        "Setophaga_cerulea_E8881": [
+          "scans/eggs/Parulidae/Setophaga_cerulea/JPEG/Setophaga_cerulea_E8881.jpg"
+        ]
+      }
+    },
+    "E8882": {
+      "family": "Icteridae",
+      "species": "Quiscalus quiscula",
+      "cards": {
+        "Quiscalus_quiscula_E8882": [
+          "scans/eggs/Icteridae/Quiscalus_quiscula/JPEG/Quiscalus_quiscula_E8882.jpg"
+        ]
+      }
+    },
+    "E8888": {
+      "family": "Tyrannidae",
+      "species": "Sayornis nigricans",
+      "cards": {
+        "Sayornis_nigricans_E8888": [
+          "scans/eggs/Tyrannidae/Sayornis_nigricans/JPEG/Sayornis_nigricans_E8888.jpg"
+        ]
+      }
+    },
+    "E8901": {
+      "family": "Corvidae",
+      "species": "Corvus brachyrhynchos",
+      "cards": {
+        "Corvus_brachyrhynchos_E8901": [
+          "scans/eggs/Corvidae/Corvus_brachyrhynchos/JPEG/Corvus_brachyrhynchos_E8901.jpg"
+        ]
+      }
+    },
+    "E9053": {
+      "family": "Icteridae",
+      "species": "Quiscalus quiscula",
+      "cards": {
+        "Quiscalus_quiscula_E9053": [
+          "scans/eggs/Icteridae/Quiscalus_quiscula/JPEG/Quiscalus_quiscula_E9053.jpg"
+        ]
+      }
+    },
+    "E9067": {
+      "family": "Hirundinidae",
+      "species": "Hirundo rustica",
+      "cards": {
+        "Hirundo_rustica_E9067": [
+          "scans/eggs/Hirundinidae/Hirundo_rustica/JPEG/Hirundo_rustica_E9067.jpg"
+        ]
+      }
+    },
+    "E9077": {
+      "family": "Cardinalidae",
+      "species": "Piranga olivacea",
+      "cards": {
+        "Piranga_olivacea_E9077": [
+          "scans/eggs/Cardinalidae/Piranga_olivacea/JPEG/Piranga_olivacea_E9077.jpg"
+        ]
+      }
+    },
+    "E9136": {
+      "family": "Anatidae",
+      "species": "Anas platyrhynchos",
+      "cards": {
+        "Anas_platyrhynchos_E9136": [
+          "scans/eggs/Anatidae/Anas_platyrhynchos/JPEG/Anas_platyrhynchos_E9136.jpg"
+        ]
+      }
+    },
+    "E9319": {
+      "family": "Charadriidae",
+      "species": "Vanellus chilensis",
+      "cards": {
+        "Vanellus_chilensis_E9319": [
+          "scans/eggs/Charadriidae/Vanellus_chilensis/JPEG/Vanellus_chilensis_E9319.jpg"
+        ]
+      }
+    }
+  }
+}

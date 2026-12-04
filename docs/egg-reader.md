@@ -10,6 +10,12 @@ Refresh the website mirror after adding or correcting scans, saved transcription
 
 The original Apps Script viewer is retained for reference and is no longer actively maintained for public display. Its setup, limits and `/exec` URLs apply to the legacy viewer. [Legacy Apps Script viewer guide](../apps_script/transcription_viewer/README.md).
 
+## Publish Zeros collection notes
+
+The [reader script](../hosted_reader/reader.js) and [collection notes](../hosted_reader/zeros-scan-notes.json) are in this checkout. The notes cover 107 E-numbers with published scans from the December 3, 2026 audit: the 79 dated entries with transcription gaps and the 28 undated entries approved for the same note. The reader looks for the note at the exact E-number, family, species, card and scan paths. It displays the note with the scans and retains any saved reading.
+
+Copy both files from `hosted_reader` into `dist\egg-reader` in the website checkout. In that checkout, run `python publish_webpage.py prepare --web-only` and confirm the upload list includes both `egg-reader/reader.js` and `egg-reader/zeros-scan-notes.json`. Add the JSON to the publisher's egg-reader asset list if needed. Then run `python publish_webpage.py publish --web-only`. Check [E8063](https://ericlaslo.com/birds/egg-reader/?e=E8063) for the scans and note, and [E1943](https://ericlaslo.com/birds/egg-reader/?e=E1943) for the note alongside an existing reading.
+
 ## Update workbook links
 
 On **Full List**, column **O (Scan Link)** opens the original scan in Drive and uses Drive sharing permissions. Column **P (Transcribed)** opens the hosted reader. The source columns are **N (catalogNumber)**, **C (Family)** and **G (Scientific Name)**. Confirm the headers before editing either workbook.
