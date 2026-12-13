@@ -210,8 +210,12 @@ This project is part of a set of tools supporting the museum egg-collection work
 - [museum-scanner](https://github.com/erl67/museum-scanner) organizes scanned slips, applies consistent filenames, and prepares JPEG and TIFF derivatives.
 - [museum-collection-analysis](https://github.com/erl67/museum-collection-analysis) provides notebooks, graphs, and maps for exploring collection dates, collectors, and geographic patterns.
 
-## Collection materials and licence
+## Licensing & Attribution
 
-Source code in this repository is licensed under the **Apache License 2.0**. A standalone `LICENSE` file has not yet been added. Sample collection images, specimen records, and other third-party materials retain their own rights and usage restrictions.
+Original content is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+The [software terms](LICENSE) allow noncommercial use, modification and sharing of the code.
+Credit the project by name and link to the source where practicable.
+Collection materials and third-party works retain their own terms.
+Rights already granted for earlier versions remain in effect.
 
 The full production collection and credentials are supplied locally. The repository contains selected sample JPEGs and some previously tracked reference reports; new test reports are ignored by default. Review actual staged files before publishing collection material: ignore rules do not remove files already tracked by Git, and custom output locations may require their own exclusions.

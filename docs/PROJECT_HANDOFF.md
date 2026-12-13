@@ -340,7 +340,7 @@ The maintainer intends to process the collection with **`gemini-3.5-flash-lite`*
 
 The README now leads with museum records, source fidelity, collection review, and practical operation. It uses neutral transcription terminology while accurately describing the configured Gemini service, transmitted images and hints, request accounting, and the limits of structural validation. Maintainer satisfaction must not become an invented benchmark or accuracy percentage.
 
-This pass changes documentation only. It corrects setup paths, sample inventory, tracked-report descriptions, stale implementation claims, relative links, and the development sequence. Existing code, prompts, default settings, source data, saved reports, journals, and quota state are unchanged. The existing README's Apache License 2.0 declaration is retained; no standalone `LICENSE` file is present, and software licensing does not establish rights over collection materials.
+This pass changes documentation only. It corrects setup paths, sample inventory, tracked-report descriptions, stale implementation claims, relative links, and the development sequence. Existing code, prompts, default settings, source data, saved reports, journals, and quota state are unchanged. At the time of this review the README carried the software terms. See the [repository license](../LICENSE) for current terms.
 
 ## Current state and verification
 
@@ -754,7 +754,7 @@ The September 18 signature/layout/plain-text prompt update intentionally changed
 | **Architectural coupling** | `load_api_key` searches domain CSV/Family directories; script `__file__` determines credential and quota locations. A naive module move could change effective configuration without changing CLI flags. |
 | **Verification gap** | Windows mutex behavior has offline coverage and some production selections were checked read-only. Cross-machine Drive coordination is unsupported. Live API compatibility, provider quotas, and measured handwriting/signature accuracy were not established by this documentation pass. |
 | **Test infrastructure tradeoff** | Optional SDK/scan tests skip when unavailable; the original-image test expects exactly three specific matching JPEGs. Curated live samples are not yet a deterministic baseline. Several tests import a monolithic `transcribe` facade, constraining first extraction. |
-| **Repository hygiene** | The README declares Apache License 2.0, but a standalone licence file is absent. Collection-material rights and the historical exposed-key rotation are not established by this documentation pass. Existing tracked reports remain tracked despite ignore rules; review staged content before publishing. |
+| **Repository hygiene** | Collection-material rights and the historical exposed-key rotation are not established by this documentation pass. Existing tracked reports remain tracked despite ignore rules. Review staged content before publishing. |
 | **Future ideas, not requirements** | A second document domain, better uncertainty provenance, a full replay manifest, reviewed response fixtures, and eventual concurrency can be considered after baseline/extraction work. Token/cost reporting already exists. |
 
 Do not fold these into this documentation task as surprise functional changes. If a later task addresses a bug, distinguish the intentional behavior change from a behavior-preserving extraction.
@@ -831,7 +831,7 @@ The original uploaded legacy script contained a credential and was not imported 
 
 The original Work handoff's hashes and inventory are historical. Current code/tests, local diffs, and the current overview above take precedence over the public tip or old archives. Preserve newer local and unpushed work.
 
-The README's existing Apache License 2.0 declaration is retained. A standalone licence file is still absent; collection images and records retain separate rights. This documentation update does not select a new licence, grant collection-material rights, commit, or publish anything.
+The historical review left licensing unchanged. The [current license](../LICENSE) separates software, original content and collection materials. Rights already granted for earlier versions remain in effect.
 
 ## How to continue development in Codex
 
