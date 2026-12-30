@@ -108,7 +108,11 @@ The reading rules cover set marks in fields and margins, including short codes a
 
 Foreign-language text, including Icelandic and German, is retained with an English translation in parentheses and a disclosure in transcription notes. An English account on the back can help interpret the front, while each side retains its own wording and details. Collector-specific guidance for Brandt handwriting and Steinbach German notes remains. Notes are normal report content and do not by themselves require review. Harmless layout differences and recognized printed form codes do not by themselves require review. A lack of flags cannot establish that every word or line was read correctly. See the [transcription and output rules](docs/transcription_rules.md) for the complete policy.
 
-Google Drive remains the working location for scans and saved transcriptions. The public egg-slip reader uses a published mirror of those files on ericlaslo.com. Search by E-number or scientific name, or browse by family. The reader displays the version currently published on the site. Changes made in Drive appear after the web mirror is refreshed. [Open Egg Slip Record Search](https://ericlaslo.com/birds/egg-reader/).
+## Publish reviewed egg slips
+
+Google Drive holds the original scans and working reports. [Egg Slip Record Search](https://cmbirds.org/egg-reader/) displays the last published review. Saving a new transcription on Drive leaves the public record unchanged until it is included in a reviewed release.
+
+From this checkout, `python publish_eggs.py check` verifies the selected release offline. **`python publish_eggs.py publish`** transfers missing data, checks the catalogue switch and refreshes the egg sitemap. Use `python publish_eggs.py repair-sitemap` to rebuild just that sitemap from the published catalogue. The website project owns the reader and can be published independently in either order. See [preparation, recovery and reader updates](docs/egg-reader.md#publish-reviewed-data).
 
 In the Google Sheet and Excel workbook, **Scan Link** opens the original Drive file. Update the **Transcribed** formulas to open each card in the hosted reader. The former Apps Script viewer and its setup instructions are retained as a legacy reference. [Reader and workbook link guide](docs/egg-reader.md) · [Legacy Apps Script viewer guide](apps_script/transcription_viewer/README.md).
 

@@ -2,7 +2,16 @@
 
 Originally prepared 22 September 2026 for moving development to Codex. Updated through **20 November 2026**, application build **2026-10-19.1**, prompt **11-11.1**. The current overview and execution map below describe this checkout; dated entries preserve the history of earlier builds. This is technical institutional memory, not a specification for a framework that already exists.
 
-## Hosted egg-slip reader - 20 November 2026
+## Current egg publication contract
+
+Use [the publication guide](egg-reader.md#publish-reviewed-data). The dated hosting instructions below are historical. Preserve the public [cmbirds.org egg reader](https://cmbirds.org/egg-reader/) and its exact record, family and species parameters.
+
+- [egg_release.py](../egg_release.py) follows the reviewed catalogue through hashed JSON, history, card links and JPEG revisions. A sealed, private release binds the target catalogue to its approved predecessors and any scan aliases. Keep working data, credentials, receipts and the pool under ignored storage. A successful structural check says nothing about human verification.
+- [publish_eggs.py](../publish_eggs.py) transfers just those dependencies, switches the catalogue after verification, preserves scan redirects and verifies the egg sitemap before reporting success. Never use a historical reader manifest as an upload list. The ignored review scripts are compatibility and audit tools. Future releases use the tracked import and publication commands.
+- The sibling website owns all presentation, metadata, shared scripts and master sitemap conventions. Use its `dist/` reader for previews and reader releases. `hosted_reader/` is an archival snapshot. Do not copy it into a release. Both projects call the website's `discovery.py`, `egg_search.py` and `egg_reader_check.py`. Keep the catalogue and index checks inside the shared lock. Never send a local master index or derive a full website release from a local catalogue.
+- Run `python -m unittest -v test_egg_publication` with the updated website checkout and Node.js available. It uses temporary directories, simulated SFTP and both command paths. Recheck [both orders, interrupted transfers, stale packages, sitemap partitions and canonical generation](testing.md#egg-publication-regression-checks) when changing this contract.
+
+## Hosted egg-slip reader - 20 November 2026 (historical)
 
 Google Drive remains the working location for scans and saved reports. The public reader now lives on ericlaslo.com and loads the published catalogue, species data and JPEGs from the site's mirror using JavaScript. Workbook transcription formulas can carry the same `e`, `family` and `species` parameters to the new reader. The **Scan Link** column continues to open the original Drive file. The maintainer will migrate both workbook copies. The inspected Egg Scan Linker source generates Drive scan links, so the transcription formula migration does not require a linker change. See the [hosted reader and workbook link guide](egg-reader.md).
 

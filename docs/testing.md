@@ -41,6 +41,33 @@ The current build, **2026-10-07.1**, ran **169 offline tests: 168 passed and one
 
 Read-only discovery of the actual `tests/inputs/` folder found **11 physical cards / 19 images** with no filename/grouping issues. The existing synthetic regression case named `test_sample_mixed_ten_cards_eighteen_images_in_one_report` still intentionally uses 10 cards / 18 images; it is a separate fixture, not an inventory of the current sample folder. All 69 local documentation links and heading targets were checked. Existing dated test/build results below remain historical evidence.
 
+## Egg publication regression checks
+
+Use `python -m unittest -v test_egg_publication` in this project with Node.js and the updated website checkout beside it, or set `CMBIRDS_WEBSITE`. Run `python -m unittest qa.test_eggs qa.test_discovery` in the website project. Use [the operating guide](egg-reader.md#publish-reviewed-data) for release checks. The tests run both command paths against temporary files and simulated hosting. Public catalogue requests are explicitly blocked in the cross-project suite. The fixture supplies unrelated collection routes so it can exercise the full website sitemap build offline.
+
+| Local publication scenario | Verified result |
+|---|---|
+| Website then full eggs, full eggs then website | Passed. Both final file trees have identical SHA-256 values. |
+| Website then incremental eggs, incremental eggs then website | Passed. Both final file trees agree, including the sitemap index. |
+| Repeat eggs | Passed. No dependency transfers on the second run. |
+| Repeat website | Passed. Same public content after the second run. |
+| Reader only | Passed. Only website-owned reader and shared assets changed. |
+| Sitemap repair only | Passed. The active catalogue restored the right URLs without sending collection files. |
+| Stale staged reader | Passed. Historical package assets never reached the public reader. |
+| Older or unexpected catalogue | Passed. A stale release stopped before transfer. Rebinding a known predecessor also failed. |
+| Interrupted transfers | Passed. Before the switch the previous catalogue stayed active. After the switch a retry finished redirects or repaired the missing sitemap. |
+| Added and removed cards | Passed. Exact encoded card IDs were added and obsolete routes disappeared. |
+| Family and species reassignment | Passed. The new placement replaced the old one and leading zeros survived. |
+| More than 40,000 URLs | Passed. A 40,002-address fixture produced parts of 40,000 and 2. |
+| Fewer partitions | Passed. Obsolete parts were retired after the index switch. Unrelated entries and their metadata survived. |
+| Concurrent index change | Passed. A second lock failed. An independent edit with unchanged file time was preserved and a retry merged the latest entries. |
+
+Additional checks cover a partial review export, immutable JPEG conflicts, manifest tampering, an edit during reader preparation, failed readback, malformed URLs, canonical collapse, restrictive indexing metadata and unauthorised upload paths.
+
+The local migration audit compared the previous website snapshot with the reviewed Family catalogue. The prior sitemap matched the prior snapshot exactly. The review added 48 uncatalogued routes and the Family update added 21. Follow-up reconciliation retired five obsolete placements for E511, E8533, E9026, E9202 and E9292. The generated egg sitemap contained 10,301 E-number routes, 110 card routes, 133 families and 1,104 species. The actual website JavaScript produced one matching canonical for each of the 11,648 addresses. The landing page is in the page sitemap. These figures describe this local review only. Each run derives its expectations from the input catalogue.
+
+The full-size rehearsal used the installed rclone executable with a temporary local destination. It transferred and verified 22,607 dependencies, exercised nine scan aliases, verified the website reader and left the master index untouched. A second run transferred zero dependencies. The sitemap-only rehearsal also left the index and all unrelated local child files unchanged. The live host was never contacted.
+
 ## Offline regression suite
 
 ### Prompt 10-28.0 consolidation - 27 October 2026
