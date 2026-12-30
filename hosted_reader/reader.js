@@ -139,53 +139,108 @@ function showSpecies(places, name, family) {
   }
 }
 
-function formatTranscription(text) {
-  const pre = element("pre");
-  const headings = [...text.matchAll(/^[ \t]*(?:#{1,6}[ \t]+)?(?:\*\*)?(?:SECTION[ \t]*:[ \t]*(?:\*\*)?)?(ANNOTATIONS|BACK[ \t]+OF[ \t]+SLIP(?:[ \t]+\d+)?|TRANSCRIPTION[ \t]+NOTES)[ \t]*(?:\*\*)?[ \t]*(?::(?:\*\*)?|(?=\r?$))/gim)];
-  pre.append(text.slice(0, headings[0]?.index ?? text.length));
-  for (const [index, heading] of headings.entries()) {
-    const body = text.slice(heading.index + heading[0].length, headings[index + 1]?.index);
-    const isBack = /^BACK/i.test(heading[1]);
-    const empty = body.split(/\r?\n/).every(line => {
-      const value = line.trim().replace(/^\[|[.\]]+$/g, "").trim();
-      return /^(?:[-–—]*|none|n\/a|blank|no annotations|no transcription notes)$/i.test(value);
-    });
-    if (!isBack && empty) continue;
+function scanLabel(side) {
+  return "Scan " + (side > 0 && side <= 26 ? String.fromCharCode(64 + side) : side);
+}
 
-    if (isBack || /^TRANSCRIPTION/i.test(heading[1])) {
-      if (pre.textContent.trim() && !/\n[ \t]*\r?\n[ \t]*$/.test(pre.textContent)) pre.append("\n");
-      pre.append(element("strong", heading[0], "transcription-heading"), body);
-    } else {
-      pre.append(heading[0], body);
+function combineNotes(annotations, notes, review) {
+  const empty = line => /^(?:[-–—]*|none|n\/a|blank|no annotations|no transcription notes)$/i
+    .test(line.trim().replace(/^\[|[.\]]+$/g, "").trim());
+  const normalize = line => line.trim().toLowerCase().replace(/\s+/g, " ").replace(/[.]+$/, "");
+  const lines = annotations.filter(line => !empty(line));
+  const seen = new Set([...lines, ...review].map(normalize));
+  for (const line of notes) {
+    if (empty(line) || seen.has(normalize(line))) continue;
+    if (/no reverse|no back|reverse (?:is )?missing/i.test(line) &&
+        review.some(note => /no reverse|no back|only the front/i.test(note))) continue;
+    if (/^Stamp \d+ differs from filename/i.test(line) &&
+        review.some(note => note.includes("earlier filename"))) continue;
+    // Keep the more detailed cancellation description when it lists the same stamps.
+    const cancellation = /^Catalogue-number cancellations (.+?): (.+)/i.exec(line);
+    if (cancellation) {
+      const duplicate = lines.findIndex(entry => entry.startsWith("Stamps " + cancellation[1] + ": ") &&
+        cancellation[2].startsWith(entry.split(": ")[1]));
+      if (duplicate >= 0) {
+        lines[duplicate] = line;
+        continue;
+      }
     }
+    lines.push(line);
+    seen.add(normalize(line));
+  }
+  return lines;
+}
+
+function formatTranscription(text, scans) {
+  const pre = element("pre");
+  const review = [];
+  const sections = [{body: [], annotations: [], notes: []}];
+  let section = sections[0], part = "body";
+  for (const line of text.split(/\r?\n/)) {
+    const heading = line.match(/^[ \t]*(?:#{1,6}[ \t]+)?(?:\*\*)?(?:SECTION[ \t]*:[ \t]*(?:\*\*)?)?(ANNOTATIONS|BACK[ \t]+OF[ \t]+SLIP(?:[ \t]+\d+)?|TRANSCRIPTION[ \t]+NOTES)[ \t]*(?:\*\*)?[ \t]*(?::(?:\*\*)?[ \t]*(.*)|$)/i);
+    const note = line.match(/^\s*Review note:\s*(.*)$/i);
+    if (note) {
+      review.push(note[1]);
+    } else if (heading) {
+      if (/^BACK/i.test(heading[1])) {
+        const side = scans[sections[0].body.length ? sections.length : sections.length - 1]?.side;
+        section = {label: scanLabel(side || (Number(heading[1].match(/\d+$/)?.[0]) || 1) + 1),
+          body: [], annotations: [], notes: []};
+        sections.push(section);
+        part = "body";
+      } else {
+        part = /^ANNOTATIONS/i.test(heading[1]) ? "annotations" : "notes";
+      }
+      if (heading[2]) section[part].push(heading[2]);
+    } else {
+      section[part].push(line);
+    }
+  }
+  for (const section of sections) {
+    const body = section.body.join("\n").trimEnd();
+    const notes = combineNotes(section.annotations, section.notes, review);
+    if (!body && !notes.length && !section.label) continue;
+    if (pre.textContent) pre.append("\n\n");
+    if (section.label) pre.append(element("strong", section.label + ":", "transcription-heading"), "\n");
+    if (body) pre.append(body);
+    if (notes.length) pre.append(body ? "\n\n" : "", "ANNOTATIONS:\n", notes.join("\n"));
+  }
+  for (const note of new Set(review)) {
+    if (pre.textContent) pre.append("\n\n");
+    pre.append(element("em", "Review note:"), " " + note);
   }
   return pre;
 }
 
-function showReading(reading, formatSections = false) {
+function showReading(reading, scans) {
   const box = element("section", undefined, "transcript-sheet reading");
-  if (reading.text) box.append(formatSections ? formatTranscription(reading.text) : element("pre", reading.text));
+  if (reading.text) box.append(scans ? formatTranscription(reading.text, scans) : element("pre", reading.text));
   else box.append(element("p", "No response text was saved."));
   box.append(element("hr", undefined, "reading-divider"));
   const metadata = element("footer", undefined, "reading-details");
+  box.append(metadata);
   if (reading.date) {
     const label = reading.dateSource === "file modified" ? "File modified"
       : reading.status === "MISSING" ? "Report date" : "Transcribed on";
     metadata.append(element("p", label + ": " + reading.date.slice(0, 10)));
   }
-  if (reading.status !== "MISSING" && reading.dateSource !== "visual review") {
+  if (scans) {
+    metadata.classList.add("current-details");
+    const links = element("nav", undefined, "reading-links");
+    links.setAttribute("aria-label", "Record links");
+    metadata.append(links);
+  }
+  if (reading.dateSource === "visual review") return box;
+  if (reading.status !== "MISSING" && (reading.program || reading.prompt)) {
     metadata.append(element("p", "Program version: " + (reading.program || "unrecorded") + " / " + (reading.prompt || "unrecorded")));
   }
   const statusText = {
     OK: "Structural checks passed.", REVIEW: "Needs review.", FAILED: "Transcription attempt failed.",
     PAUSED: "Transcription attempt paused.", MISSING: "Catalogue information only."
   };
-  const details = reading.dateSource === "visual review"
-    ? ["Visual review completed."]
-    : [statusText[reading.status], reading.reused ? "Reused reading." : "", reading.review];
+  const details = [statusText[reading.status], reading.reused ? "Reused reading." : "", reading.review];
   if (["FAILED", "PAUSED"].includes(reading.status) && reading.text) details.push("Retained partial response.");
   metadata.append(element("p", details.filter(Boolean).join(" ")));
-  box.append(metadata);
   return box;
 }
 
@@ -199,7 +254,7 @@ function showScans(scans) {
     const url = "../scans/eggs/" + path;
     const figure = element("figure");
     const open = link("", url);
-    const label = scan.label || ({ 1: "Front", 2: "Back" })[scan.side] || (scan.side ? "Side " + scan.side : "Scan");
+    const label = scan.label || (scan.side ? scanLabel(scan.side) : "Scan");
     const img = element("img");
     img.alt = label + " · " + scan.name;
     img.decoding = "async";
@@ -219,7 +274,7 @@ function addHistory(current, card, digest, index) {
   const section = element("section", undefined, "history");
   section.id = "history-" + index;
   section.hidden = true;
-  const toggle = link("Load old transcriptions of this card", "#" + section.id, "history-toggle");
+  const toggle = link("Old transcriptions", "#" + section.id, "history-toggle");
   toggle.setAttribute("aria-controls", section.id);
   toggle.setAttribute("aria-expanded", "false");
   let readings;
@@ -231,7 +286,7 @@ function addHistory(current, card, digest, index) {
     section.hidden = retry ? false : !section.hidden;
     retry = false;
     toggle.setAttribute("aria-expanded", String(!section.hidden));
-    toggle.textContent = section.hidden ? "Show old transcriptions of this card" : "Hide old transcriptions";
+    toggle.textContent = "Old transcriptions";
     if (section.hidden) return;
     if (!readings) {
       loading = true;
@@ -252,20 +307,13 @@ function addHistory(current, card, digest, index) {
     }
     section.querySelector("h3").focus();
   });
-  current.append(toggle);
+  current.querySelector(".reading-links").append(toggle);
   card.append(section);
 }
 
 function showCard(item, index, scanNoteOnly = false) {
   const card = element("article", undefined, "card");
   card.append(element("h3", item.id));
-  if (item.replacedBy) {
-    const notice = element("p", "This image is now filed with ");
-    notice.append(link(item.replacedBy.label, recordUrl(item.replacedBy, item.replacedBy.key)), ".");
-    card.append(notice);
-    if (item.history) addHistory(card, card, item.history, index);
-    return card;
-  }
   for (const related of item.related || []) {
     const note = element("p", "Related record ");
     note.append(link(related.label, recordUrl(related, related.key)));
@@ -278,18 +326,36 @@ function showCard(item, index, scanNoteOnly = false) {
   const columns = element("div", undefined, "page-columns");
   const current = element("section", undefined, "page-column");
   current.append(element("h3", "Current transcription", "column-label"));
-  current.append(item.current ? showReading(item.current, true) : element("p", "No transcription is available for this card."));
+  current.append(item.current ? showReading(item.current, item.scans) : element("p", "No transcription is available for this card."));
   columns.append(showScans(item.scans), current);
   card.append(columns);
-  if (item.history) addHistory(current, card, item.history, index);
+  if (item.current && item.history) addHistory(current, card, item.history, index);
   return card;
+}
+
+async function addProjectLinks(recordSection, number, species) {
+  const targets = recordSection.querySelectorAll(".reading-links");
+  const container = element("div");
+  const {appendSpecimenLinks} = await import("../ornis/related.js");
+  await appendSpecimenLinks(container, number, "eggs", species);
+  if (!targets.length) {
+    recordSection.append(...container.children);
+    return;
+  }
+  const links = Array.from(container.querySelectorAll("a"), anchor => {
+    const label = anchor.textContent;
+    anchor.textContent = label.includes("Atlas") ? "Atlas" : "ORNIS";
+    anchor.setAttribute("aria-label", label);
+    return anchor;
+  });
+  for (const target of targets) target.prepend(...links.map(anchor => anchor.cloneNode(true)));
 }
 
 async function showRecord(places, raw, family, species) {
   const number = /^(?:E|CM)?([0-9]+)$/i.exec(raw);
   const key = number ? "E" + number[1] : raw;
   const candidates = places.filter(place => place.keys.includes(key));
-  const matches = candidates.length === 1 && number ? candidates : candidates.filter(place =>
+  const matches = candidates.filter(place =>
     (!family || place.family.toLowerCase() === family.toLowerCase())
     && (!species || normalizedSpecies(place.species) === normalizedSpecies(species)));
   if (!matches.length) {
@@ -346,14 +412,16 @@ async function showRecord(places, raw, family, species) {
     }
     if (coveredCards.size) recordSection.append(element("p", scanNotes.note, "collection-note"));
   }
-  record.cards.forEach((card, i) => recordSection.append(showCard(card, i + 1, coveredCards.has(card))));
-  if (!record.cards.length && !record.catalogue.length) {
+  const cards = record.cards.filter(card => !card.replacedBy);
+  cards.forEach((card, i) => recordSection.append(showCard(card, i + 1, coveredCards.has(card))));
+  if (!cards.length && !record.catalogue.length) {
     recordSection.append(element("p", "This catalogue record has no published scans or transcription."));
   }
   if (record.catalogue.length) {
     recordSection.append(element("h3", "Catalogue information"));
     for (const row of record.catalogue) recordSection.append(showReading(row));
   }
+  addProjectLinks(recordSection, isNumber(key) ? key : "", place.species).catch(() => {});
   if (location.hash === "#record") recordSection.scrollIntoView();
 }
 

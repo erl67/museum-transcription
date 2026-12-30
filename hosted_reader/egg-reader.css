@@ -1,0 +1,40 @@
+/* Egg-slip catalogue and card details. */
+.eggs .family-browse { margin: 12px 0 0; }
+.eggs .species-list, .eggs .record-list {
+  display: flex; flex-wrap: wrap; list-style: none; gap: 8px 24px; padding: 0;
+}
+.eggs .species-list { margin: 0; padding: 0 24px 20px; }
+.eggs .record-list li, .eggs .species-list li { overflow-wrap: anywhere; }
+.eggs .record-heading { border-top: 1px solid var(--border); padding-top: 20px; }
+.eggs .record-heading p { margin: 4px 0; }
+.eggs .record-sequence { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.eggs .record-sequence .disabled { opacity: .7; }
+.eggs .card { margin-top: 28px; }
+.egg-scans figure + figure { margin-top: 20px; }
+.egg-scans img { display: block; width: 100%; height: auto; background: #e9e8e0; }
+.egg-scans a { display: block; }
+.egg-scans figcaption { margin-top: 6px; }
+.eggs .history { margin: 24px 0; padding: 0 0 6px; }
+.eggs .reading + .reading { margin-top: 14px; }
+.eggs .transcription-heading { font-size: 1.125em; font-weight: 700; }
+.eggs .reading-details { color: #69736d; font-size: .75rem; }
+.eggs .project-links { display: grid; justify-items: start; gap: .45rem; }
+.eggs .current-details {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px;
+  color: #45584f; font-size: .8125rem;
+}
+.eggs .current-details p { margin: 0; }
+.eggs .reading-links {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end;
+  margin-left: auto; font-size: .75rem;
+}
+.eggs .reading-links:empty { display: none; }
+.eggs .reading-links a { color: #64716b; white-space: nowrap; text-underline-offset: 2px; }
+.eggs .reading-links a:hover, .eggs .reading-links a:focus-visible { color: var(--link); }
+.eggs .reading-links a::before {
+  content: "·"; display: inline-block; color: #77847c; margin: 0 .52em; text-decoration: none;
+}
+@container (max-width: 380px) {
+  .eggs .reading-links { flex-basis: 100%; }
+  .eggs .reading-links a:first-child::before { content: none; }
+}
