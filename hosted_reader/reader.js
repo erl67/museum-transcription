@@ -173,14 +173,16 @@ function showReading(reading, formatSections = false) {
       : reading.status === "MISSING" ? "Report date" : "Transcribed on";
     metadata.append(element("p", label + ": " + reading.date.slice(0, 10)));
   }
-  if (reading.status !== "MISSING") {
+  if (reading.status !== "MISSING" && reading.dateSource !== "visual review") {
     metadata.append(element("p", "Program version: " + (reading.program || "unrecorded") + " / " + (reading.prompt || "unrecorded")));
   }
   const statusText = {
     OK: "Structural checks passed.", REVIEW: "Needs review.", FAILED: "Transcription attempt failed.",
     PAUSED: "Transcription attempt paused.", MISSING: "Catalogue information only."
   };
-  const details = [statusText[reading.status], reading.reused ? "Reused reading." : "", reading.review];
+  const details = reading.dateSource === "visual review"
+    ? ["Visual review completed."]
+    : [statusText[reading.status], reading.reused ? "Reused reading." : "", reading.review];
   if (["FAILED", "PAUSED"].includes(reading.status) && reading.text) details.push("Retained partial response.");
   metadata.append(element("p", details.filter(Boolean).join(" ")));
   box.append(metadata);
@@ -197,7 +199,7 @@ function showScans(scans) {
     const url = "../scans/eggs/" + path;
     const figure = element("figure");
     const open = link("", url);
-    const label = ({ 1: "Front", 2: "Back" })[scan.side] || (scan.side ? "Side " + scan.side : "Scan");
+    const label = scan.label || ({ 1: "Front", 2: "Back" })[scan.side] || (scan.side ? "Side " + scan.side : "Scan");
     const img = element("img");
     img.alt = label + " · " + scan.name;
     img.decoding = "async";
@@ -257,6 +259,18 @@ function addHistory(current, card, digest, index) {
 function showCard(item, index, scanNoteOnly = false) {
   const card = element("article", undefined, "card");
   card.append(element("h3", item.id));
+  if (item.replacedBy) {
+    const notice = element("p", "This image is now filed with ");
+    notice.append(link(item.replacedBy.label, recordUrl(item.replacedBy, item.replacedBy.key)), ".");
+    card.append(notice);
+    if (item.history) addHistory(card, card, item.history, index);
+    return card;
+  }
+  for (const related of item.related || []) {
+    const note = element("p", "Related record ");
+    note.append(link(related.label, recordUrl(related, related.key)));
+    card.append(note);
+  }
   if (scanNoteOnly && !item.current) {
     card.append(showScans(item.scans));
     return card;

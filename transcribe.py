@@ -1410,7 +1410,7 @@ def with_location_annotation(text: str, note: str) -> str:
     return text.rstrip("\r\n") + "\n\nANNOTATIONS:\n" + note
 
 
-def output_block(card: Card, result: dict, cached: bool = False) -> str:
+def output_block(card: Card, result: dict, cached: bool = False, *, review_date: str | None = None) -> str:
     bar = "=" * 50
     # Fixed left padding aligns CM labels (and their digits) across all records.
     # Shared slips list every CM number on its own banner line, then one body.
@@ -1424,6 +1424,14 @@ def output_block(card: Card, result: dict, cached: bool = False) -> str:
     if review:
         lines.append(review)
     lines.append("FILES: " + "; ".join(path.name for path in card.paths))
+    if review_date is not None:
+        if cached or result["status"] not in {"ok", "review"}:
+            raise ValueError("A visual review requires a completed, newly reviewed card.")
+        if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", review_date):
+            raise ValueError("Use YYYY-MM-DD for a visual review date.")
+        datetime.strptime(review_date, "%Y-%m-%d")
+        lines.extend([f"Transcribed on: {review_date}", bar, result["text"]])
+        return "\n".join(lines).rstrip("\r\n") + "\n\n\n"
     if result.get("model"):
         lines.append(f"MODEL: {result['model']}")
     metadata = result.get("request_metadata")

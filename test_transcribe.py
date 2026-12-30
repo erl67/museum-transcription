@@ -793,6 +793,18 @@ class DatasetTest(unittest.TestCase):
         self.assertNotIn("estimated USD", block)
         self.assertTrue(block.endswith("body\n\n\n"))
 
+    def test_visual_review_header_keeps_source_and_report_spacing(self):
+        card = self.cards({"E4927"})[0]
+        body = "Name: Finch\nANNOTATIONS:\nTRANSCRIPTION NOTES:"
+        result = dict(status="ok", text=body)
+        block = t.output_block(card, result, review_date="2026-12-28")
+        self.assertIn("FILES: Accipiter_gentilis_E4927.jpg\nTranscribed on: 2026-12-28\n", block)
+        self.assertNotIn("Program version:", block)
+        self.assertTrue(block.endswith("=" * 50 + "\n" + body + "\n\n\n"))
+        self.assertNotIn("Transcribed on:", t.output_block(card, result))
+        with self.assertRaises(ValueError):
+            t.output_block(card, result, cached=True, review_date="2026-12-28")
+
     def test_shared_field_lines_and_missing_colons_are_accepted_without_retry(self):
         card = self.cards({"E4927"})[0]
         body = ("Name Finch\nNo. of eggs in set 5 Set mark 378 A\n"
